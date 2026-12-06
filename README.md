@@ -73,19 +73,6 @@
 
 ---
 
-## 📊 Моя статистика
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sardorbees&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sardorbees&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sardorbees&theme=tokyonight" />
-</p>
-
----
-
 - 🛒 **E-commerce Platform (React + Django)**  
   Полноценный онлайн-магазин с современной архитектурой:
 
