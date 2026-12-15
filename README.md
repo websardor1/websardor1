@@ -12,10 +12,10 @@
 
 ## 🌐 Обо мне
 
-- 🚀 Работаю с: Vue, Nuxt.js, Reactjs, Next.js  
+- 🚀 Работаю с: Vue.js, Nuxt.js, Reactjs, Next.js  
 - ⚡ Использую: SSR / SSG  
 - 🐍 Backend: Python + Django  
-- 🤖 Разрабатываю Telegram ботов  
+- 🤖 Разрабатываю Telegram ботов и Веб-Сайтов 
 - 🌐 Сайт: https://websardor.uz 
 
 ---
