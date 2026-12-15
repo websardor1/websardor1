@@ -5,7 +5,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=36BCF7&center=true&vCenter=true&lines=Frontend+Developer;Backend+Developer;Full-Stack+Developer;Vue.js+%7C+Nuxt.js+%7C+React.js;Python+Django+Developer;Telegram+Bot+Developer" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=36BCF7&center=true&vCenter=true&lines=Frontend+Разработчик;Backend+Разработчик;Full-Stack+Разработчик;Vue.js+%7C+Nuxt.js+%7C+React.js;Python+Django+Developer;Telegram+Bot+Developer" />
 </p>
 
 ---
